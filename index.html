@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfumes Dior</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Barra de navegación -->
+    <header class="navbar">
+        <div class="logo">DIOR</div>
+        <input type="checkbox" id="menu-toggle" class="menu-toggle">
+        <label for="menu-toggle" class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#hombres">Perfumes Hombres</a></li>
+                <li><a href="#mujeres">Perfumes Mujeres</a></li>
+                <li><a href="#catalogo">Catálogo</a></li>
+                <li><a href="#videos">Campañas</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Sección Inicio -->
+    <section id="inicio" class="content-section">
+        <h1 class="section-title">Colección Destacada</h1>
+        <div class="banner-grid">
+            <div class="banner-quad">
+                <div class="img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1615396899839-c99c121888b0?auto=format&fit=crop&w=600&q=80" alt="Dior Sauvage">
+                </div>
+                <div class="leyenda">
+                    <h3>Dior Sauvage</h3>
+                    <p>Descubre nuestra esencia salvaje y elegancia pura.</p>
+                </div>
+            </div>
+            <div class="banner-quad">
+                <div class="img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1595425970377-c9703cf48b6d?auto=format&fit=crop&w=600&q=80" alt="Miss Dior">
+                </div>
+                <div class="leyenda">
+                    <h3>Miss Dior</h3>
+                    <p>Fragancias de alta calidad diseñadas para ti.</p>
+                </div>
+            </div>
+            <div class="banner-quad">
+                <div class="img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=600&q=80" alt="J'adore">
+                </div>
+                <div class="leyenda">
+                    <h3>J'adore</h3>
+                    <p>Nuestros logros aromáticos hablan por nosotros.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección: Perfumes de Hombres -->
+    <section id="hombres" class="content-section bg-alt">
+        <h2 class="section-title">Perfumes de Hombres</h2>
+        <p class="section-subtitle">Intensidad, frescura y el carácter inconfundible de Dior Homme.</p>
+        
+        <div class="banner-grande-container">
+            <div class="banner-grande">
+                <div class="img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1523293182086-7651a899d37f?auto=format&fit=crop&w=800&q=80" alt="Dior Homme">
+                </div>
+                <div class="leyenda-grande">
+                    <h3>Dior Homme</h3>
+                    <p>Intensidad amaderada y sofisticación masculina en su máxima expresión.</p>
+                    <button class="btn-ver" onclick="abrirDetalles('Dior Homme', 'Una fragancia con una firma amaderada y especiada, que deja una estela de elegancia inconfundible y duradera.', '$135.00', 'https://images.unsplash.com/photo-1523293182086-7651a899d37f?auto=format&fit=crop&w=800&q=80')">VER DETALLES</button>
+                </div>
+            </div>
+            <div class="banner-grande">
+                <div class="img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1616949755610-8c9bbc08f138?auto=format&fit=crop&w=800&q=80" alt="Sauvage Elixir">
+                </div>
+                <div class="leyenda-grande">
+                    <h3>Sauvage Elixir</h3>
+                    <p>Una estela nocturna, potente y misteriosa que redefine la frescura.</p>
+                    <button class="btn-ver" onclick="abrirDetalles('Sauvage Elixir', 'Concentración extrema donde la frescura emblemática de Sauvage se embriaga con un corazón de especias, una esencia de lavanda a medida y un conjunto de maderas dulces.', '$180.00', 'https://images.unsplash.com/photo-1616949755610-8c9bbc08f138?auto=format&fit=crop&w=800&q=80')">VER DETALLES</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección: Perfumes de Mujeres -->
+    <section id="mujeres" class="content-section">
+        <h2 class="section-title">Perfumes de Mujeres</h2>
+        <p class="section-subtitle">Sutileza, sofisticación y la alta costura hecha fragancia femenina.</p>
+        
+        <div class="banner-grande-container">
+            <div class="banner-grande">
+                <div class="img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=800&q=80" alt="Miss Dior Femenino">
+                </div>
+                <div class="leyenda-grande">
+                    <h3>Miss Dior Rose N'Roses</h3>
+                    <p>Un himno al amor, a la alegría y a la feminidad floral más pura.</p>
+                    <button class="btn-ver" onclick="abrirDetalles('Miss Dior Rose N\'Roses', 'Una fragancia chispeante y floral, una profusión de rosas de Grasse refrescadas por un toque de bergamota.', '$145.00', 'https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=800&q=80')">VER DETALLES</button>
+                </div>
+            </div>
+            <div class="banner-grande">
+                <div class="img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=800&q=80" alt="J'adore Luxury">
+                </div>
+                <div class="leyenda-grande">
+                    <h3>J'adore Eau de Parfum</h3>
+                    <p>El grandioso bouquet floral femenino hecho oro líquido y sensualidad.</p>
+                    <button class="btn-ver" onclick="abrirDetalles('J\'adore Eau de Parfum', 'El icónico bouquet floral de Dior, elaborado a medida. Un perfume de mujer que encarna la máxima expresión de la feminidad.', '$160.00', 'https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=800&q=80')">VER DETALLES</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catálogo Interactivo -->
+    <section id="catalogo" class="content-section bg-alt">
+        <h2 class="section-title">Catálogo Interactivo</h2>
+        <p class="section-subtitle">Haz clic en "Ver Detalles" para descubrir más sobre nuestras fragancias.</p>
+        
+        <div class="productos-container">
+            <div class="producto-card">
+                <div class="producto-imagen">
+                    <img src="https://images.unsplash.com/photo-1615396899839-c99c121888b0?auto=format&fit=crop&w=600&q=80" alt="Dior Sauvage">
+                </div>
+                <div class="producto-info">
+                    <h3>Sauvage Parfum</h3>
+                    <p class="precio">$165.00</p>
+                    <button class="btn-ver" onclick="abrirDetalles('Sauvage Parfum', 'Una estela de sándalo y haba tonka rica en matices, que ilumina la frescura de la mandarina especiada.', '$165.00', 'https://images.unsplash.com/photo-1615396899839-c99c121888b0?auto=format&fit=crop&w=600&q=80')">VER DETALLES</button>
+                </div>
+            </div>
+
+            <div class="producto-card">
+                <div class="producto-imagen">
+                    <img src="https://images.unsplash.com/photo-1595425970377-c9703cf48b6d?auto=format&fit=crop&w=600&q=80" alt="Miss Dior">
+                </div>
+                <div class="producto-info">
+                    <h3>Miss Dior</h3>
+                    <p class="precio">$140.00</p>
+                    <button class="btn-ver" onclick="abrirDetalles('Miss Dior', 'Un bouquet millefiori olfativo. La rosa centifolia de notas melosas y picantes rige este corazón floral aterciopelado.', '$140.00', 'https://images.unsplash.com/photo-1595425970377-c9703cf48b6d?auto=format&fit=crop&w=600&q=80')">VER DETALLES</button>
+                </div>
+            </div>
+
+            <div class="producto-card">
+                <div class="producto-imagen">
+                    <img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=600&q=80" alt="J'adore">
+                </div>
+                <div class="producto-info">
+                    <h3>J'adore</h3>
+                    <p class="precio">$155.00</p>
+                    <button class="btn-ver" onclick="abrirDetalles('J\'adore', 'Las flores del bouquet de J\'adore se liberan en una nueva fragancia sensual, voluptuosa y envolvente.', '$155.00', 'https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=600&q=80')">VER DETALLES</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EL APARTADO (VENTANA EMERGENTE / MODAL) -->
+    <div id="modalDetalles" class="modal-contenedor">
+        <div class="modal-caja">
+            <button class="btn-cerrar" onclick="cerrarDetalles()">&times;</button>
+            <div class="modal-contenido-grid">
+                <div class="modal-img-container">
+                    <img id="modalImg" src="" alt="Producto">
+                </div>
+                <div class="modal-texto">
+                    <h2 id="modalTitulo">Nombre del Producto</h2>
+                    <h3 id="modalPrecio" class="precio-destacado">$0.00</h3>
+                    <div class="separador"></div>
+                    <h4>Descripción de la fragancia</h4>
+                    <p id="modalDesc">Aquí va la descripción del producto.</p>
+                    <button class="btn-comprar">Añadir al carrito</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- --- Banners de Videos Publicitarios --- -->
+    <section id="videos" class="content-section">
+        <h2 class="section-title">Campañas Audiovisuales</h2>
+        <p class="section-subtitle">Descubre el universo y la elegancia detrás de cada anuncio.</p>
+        
+        <div class="banner-grid">
+            <div class="banner-quad">
+                <div class="img-wrapper">
+                    <video controls poster="https://images.unsplash.com/photo-1615396899839-c99c121888b0?auto=format&fit=crop&w=1200&q=80">
+                        <source src="video 1 (1).mp4" type="video/mp4">
+                        Tu navegador no soporta el video.
+                    </video>
+                </div>
+                <div class="leyenda">
+                    <h3>MISS DIOR</h3>
+                    <p>La fuerza del desierto y el espíritu libre en movimiento.</p>
+                </div>
+            </div>
+
+            <div class="banner-quad">
+                <div class="img-wrapper">
+                    <video controls poster="https://images.unsplash.com/photo-1595425970377-c9703cf48b6d?auto=format&fit=crop&w=1200&q=80">
+                        <source src="video 2.mp4" type="video/mp4">
+                        Tu navegador no soporta el video.
+                    </video>
+                </div>
+                <div class="leyenda">
+                    <h3>DIOR RAMME</h3>
+                    <p>Un estallido de amor, flores y color capturado en imágenes.</p>
+                </div>
+            </div>
+
+            <div class="banner-quad">
+                <div class="img-wrapper">
+                    <video controls poster="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=1200&q=80">
+                        <source src="video 3.mp4" type="video/mp4">
+                        Tu navegador no soporta el video.
+                    </video>
+                </div>
+                <div class="leyenda">
+                    <h3>J´DIOR</h3>
+                    <p>La máxima expresión de sensualidad, oro y elegancia eterna.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Estilo Basado en la Referencia -->
+    <footer class="footer-container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Sobre Dior</h4>
+                <ul>
+                    <li><a href="#inicio">Colección</a></li>
+                    <li><a href="#hombres">Hombres</a></li>
+                    <li><a href="#mujeres">Mujeres</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Fragancias</h4>
+                <ul>
+                    <li><a href="#catalogo">Catálogo</a></li>
+                    <li><a href="#videos">Campañas</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contacto</h4>
+                <ul>
+                    <li><a href="#">Solicitud de Información</a></li>
+                    <li><a href="#">Bolsa de Trabajo</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>¡VENGA A CONOCERNOS!</h4>
+                <p>Av. Principal #123, Luxury District, Ciudad de México C.P. 01000</p>
+                <p>WhatsApp (55) 44485236 Ventas</p>
+                <p>(55) 2163 5662 Conmutador</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="footer-logo">DIOR</div>
+            <p style="font-size: 11px; color: #888; letter-spacing: 2px; text-transform: uppercase;">"Innovación, elegancia y compromiso en cada detalle."</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
